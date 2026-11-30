@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Logan Howard Thomas is actively seeking a full-time software engineering role in Greater Los Angeles and Dallas-Fort Worth, and is available to start. Full-stack work with React, Next.js, TypeScript, Node.js, and Python.">
+    <meta name="description" content="Logan Howard Thomas builds web and iOS apps. The iphones.la app is on the App Store. He is seeking a full-time software engineering role in Greater Los Angeles and Dallas-Fort Worth, and is available to start.">
     <meta name="keywords" content="Software Engineer, Full-Stack Developer, React, Next.js, TypeScript, Python, Los Angeles, Dallas, Logan Howard Thomas">
     <meta name="author" content="Logan Howard Thomas">
     <meta property="og:title" content="Logan Howard Thomas | Software Engineer">
@@ -46,8 +46,8 @@
                 <h1>Available to start a full-time role.</h1>
                 <p class="lede">
                     Software engineer looking in Greater Los Angeles and Dallas-Fort Worth.
-                    I build production web apps with React, Next.js, TypeScript, Node.js, and Python.
-                    Contract work stays part-time while I search.
+                    I build web and iOS apps with React, Next.js, TypeScript, Node.js, and Python.
+                    Most of my work right now is iphones.la: the iOS app on the App Store, and a buyback chatbot that runs on a local Qwen model.
                 </p>
                 <p class="actions">
                     <a class="btn btn-primary" href="#projects">See the work</a>
@@ -71,7 +71,7 @@
             <div class="sheet">
                 <div class="section-top">
                     <h2 id="capabilities-heading">Capabilities</h2>
-                    <p>React, Next.js, TypeScript, Node.js, and Python, including Flask and FastAPI. PostgreSQL, SQLite, MySQL, MongoDB, and Supabase. Vercel and Render. I have used AI in the building itself for the past four years.</p>
+                    <p>React, Next.js, TypeScript, Node.js, and Python, including Flask and FastAPI. PostgreSQL, SQLite, MySQL, MongoDB, and Supabase. Vercel and Render. I use Cursor and Claude Code.</p>
                 </div>
                 <ol class="caps">
                     <li>
@@ -94,14 +94,9 @@
                         <h3>Tools for a team</h3>
                         <p>The screens someone uses to run the product. The inbox for the shop, and the views that support a real decision, not a diagram of them.</p>
                     </li>
-                    <li>
-                        <h3>Learning features</h3>
-                        <p>A capstone that put a TensorFlow model inside the application, with FastAPI, React, and PostgreSQL, and an analytics view for the recommendations.</p>
-                    </li>
                     <li class="ai-use">
                         <h3>Using AI</h3>
-                        <p>I have used AI while building software for the past four years. Day to day that means reading a codebase I do not know yet, drafting a first pass of a function or a query, and testing an approach before I commit to it. I keep the design, I check what comes back, and I ship only what I can explain.</p>
-                        <p>The same habit shows up in the product, not only in the editor. The adaptive-learning capstone put the model in the workflow people actually used: recommendations from Python and TensorFlow, FastAPI and PostgreSQL behind them, and a React view so the results were visible.</p>
+                        <p>I have used AI while building software for the past four years. Day to day that is Cursor and Claude Code: reading a codebase I do not know yet, drafting a first pass, and testing an approach before I commit to it. I keep the design, I check what comes back, and I ship only what I can explain.</p>
                     </li>
                 </ol>
             </div>
@@ -111,58 +106,36 @@
             <div class="sheet">
                 <div class="section-top">
                     <h2 id="projects-heading">Work</h2>
-                    <p>The build I am in the middle of, then three earlier ones.</p>
+                    <p>The App Store app and the buyback chatbot, then the hackathon.</p>
                 </div>
 
                 <article class="feature" id="iphones-la">
                     <div>
-                        <p class="kicker kicker-light">In progress · private client, Los Angeles</p>
+                        <p class="kicker kicker-light">App Store · private client, Los Angeles</p>
                         <h3 id="case-iphones-title">iphones.la</h3>
                         <p>
-                            The shop already sells used Apple devices. I am building the buyback side.
-                            A customer describes a device in a chatbot running on Qwen. A Python pricing flow turns that into a cash offer, and staff can take the same thread from a React inbox. Messages go through BlueBubbles.
+                            I shipped the first version of the iOS app to the App Store, and I am building the second. The shop sells used Apple devices in Los Angeles.
                         </p>
                         <p>
-                            The inbox is a Fastify API with WebSockets. Threads, device details, and offers live in SQLite. The public shop is up. The buyback system is the part still being built. I shipped the first version of the iOS app to the App Store, and I am building the second.
+                            The buyback chatbot runs on a local Qwen model. A customer describes a device, a Python pricing flow turns that into a cash offer, and staff can take the same thread from a React inbox. Messages go through BlueBubbles. The inbox is a Fastify API with WebSockets, and threads, device details, and offers live in SQLite.
                         </p>
                         <p class="stack">React, Fastify, WebSockets, SQLite, Python, Qwen, BlueBubbles</p>
                         <p class="actions">
+                            <a class="btn btn-light" href="https://apps.apple.com/us/app/iphones-la-buy-sell-trade/id6836681891" target="_blank" rel="noopener noreferrer">App Store</a>
                             <a class="btn btn-light" href="https://iphones.la" target="_blank" rel="noopener noreferrer">iphones.la</a>
                         </p>
                     </div>
                     <ul class="feature-list">
-                        <li>Qwen chatbot for buying and selling devices</li>
+                        <li>First iOS version on the App Store, second version in progress</li>
+                        <li>Local Qwen chatbot for buying and selling devices</li>
                         <li>BlueBubbles for the message thread</li>
                         <li>Python pricing flow, from a description to an offer</li>
                         <li>Staff can take over any thread</li>
                         <li>Live updates over WebSockets</li>
-                        <li>First iOS version on the App Store, second version in progress</li>
                     </ul>
                 </article>
 
                 <div class="rows">
-                    <article class="row" id="budy-study">
-                        <div>
-                            <h3>budy.study</h3>
-                            <p class="meta">A study product I started</p>
-                        </div>
-                        <div>
-                            <p>Groups, live messages, Auth0, and Supabase. I owned the product, the stack, and getting it deployed.</p>
-                            <p class="meta">React, Node.js, WebSockets, Supabase, Auth0</p>
-                            <p><a href="https://budy.study" target="_blank" rel="noopener noreferrer">budy.study</a></p>
-                        </div>
-                    </article>
-                    <article class="row">
-                        <div>
-                            <h3>Adaptive learning</h3>
-                            <p class="meta">Capstone</p>
-                        </div>
-                        <div>
-                            <p>Personalized practice. The model feeds recommendations, and a small analytics view shows the results in the app.</p>
-                            <p class="meta">Python, TensorFlow, FastAPI, React, PostgreSQL</p>
-                            <p><a href="mailto:loganipad@gmail.com?subject=Adaptive%20learning%20system">Ask me about it</a></p>
-                        </div>
-                    </article>
                     <article class="row">
                         <div>
                             <h3>Northcoast mapping</h3>
@@ -191,7 +164,7 @@
                     </div>
                     <ul>
                         <li>Contract and freelance work while I look for a full-time role. Available to start.</li>
-                        <li>Building the iphones.la buyback chatbot, the team inbox, the Python pricing flow, and the iOS app. The first version is on the App Store.</li>
+                        <li>Shipped the first version of the iphones.la iOS app to the App Store, and building the second. Also building the buyback chatbot, the team inbox, and the Python pricing flow.</li>
                         <li>Shipped applications with React, Next.js, TypeScript, Node.js, and Python on Vercel and Render.</li>
                         <li>APIs and data on PostgreSQL, SQLite, MySQL, MongoDB, and Supabase, plus Auth0 and Stripe.</li>
                     </ul>
