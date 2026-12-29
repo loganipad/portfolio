@@ -398,6 +398,15 @@ h1 {
     margin-bottom: 8px;
 }
 
+.job .meta {
+    margin: 0 0 8px;
+}
+
+.job-head h3,
+.job-head .meta {
+    margin: 0;
+}
+
 .job ul {
     margin: 0 0 14px;
     padding-left: 1.1em;
@@ -406,12 +415,6 @@ h1 {
 
 .job li + li {
     margin-top: 6px;
-}
-
-.school {
-    font-family: var(--mono);
-    font-size: 13px;
-    color: var(--muted);
 }
 
 .contact {
